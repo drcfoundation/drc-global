@@ -2,21 +2,21 @@ export const WhitePaperContentEn = [
   {
     heading: "I. ABSTRACT",
     contents: [
-      "COVID-19 pandemic has caused a substantial disruption of the global economy. To preserve its stability, central banks across the globe have significantly eased monetary policy by cutting policy rates and provided enormous liquidity to the market. However, fiscal and monetary policies implemented because of the economic crisis have exposed serious vulnerabilities in the current financial system. Historically, the increase in the money supply causes inflation and reduces purchasing power. During the economic recession, people tend to lose their trust in a centralized financial system and hedge inflation risks by investing in “store of value” assets that are expected to retain or increase their value over time.",
+      "COVID-19 pandemic has caused a substantial disruption of the global economy. To preserve its stability, central banks across the globe have significantly eased monetary policy by cutting policy rates and provided extensive liquidity to the market. However, fiscal and monetary policies implemented because of the economic crisis have exposed structural vulnerabilities in the financial system. Historically, the increase in the money supply causes inflation and reduces purchasing power. During the economic recession, people tend to lose their trust in a centralized financial system and hedge inflation risks by investing in “store of value” assets that are expected to retain or increase their value over time.",
     ],
   },
   {
     heading: "II. THE RISE OF THE DECENTRALIZED ECONOMY",
     contents: [
       "Current financial system with a central authority has an inherent problem: the goals of the authority can diverge from the goals of the users of the system. With the introduction of Bitcoin, it became clear that the governance system can function in a decentralized manner. Bitcoin introduced an innovative approach to processing payments without a trusted third party. The functions of a bank have been replaced by an open-source software where network participants vote with their computing power to determine whether a financial transaction is valid.",
-      "Ethereum, the second largest blockchain, allows its users to build decentralized financial applications. Whereas traditional financial system is based on centralized infrastructure that is managed by authorities, institutions, and intermediaries, decentralized finance is powered by a public code. By deploying smart contracts on Ethereum blockchain, it became possible to launch innovative financial products that are available to almost anyone. The sector is growing exponentially, and we may witness a global adoption of decentralized finance in the foreseeable future.",
+      "Ethereum, the second largest blockchain, allows its users to build decentralized financial applications. Whereas traditional financial system is based on centralized infrastructure that is managed by institutions and intermediaries, decentralized finance is powered by a public code. By deploying smart contracts on Ethereum blockchain, it became possible to launch innovative financial products that are available to almost anyone. The sector is growing exponentially, and we may witness a global adoption of decentralized finance in the foreseeable future.",
     ],
   },
   {
     heading: "III. GROWING DEMAND FOR A DIGITAL STORE OF VALUE",
     contents: [
-      "We expect the demand for decentralized “store of value” assets to rise considerably as the risk of currency debasement increases. Institutional and individual investors become more aware of the serious flaws in the current financial system. This awareness will drive demand for non-correlated “store of value” assets. Our conviction is that the monetary value and the security of a store of value need not relate to any centralized power and blockchain technology elegantly solves this problem.",
-      "Currently, gold and bitcoin are considered the most efficient “store of value” assets. Both of them show low correlation with traditional asset classes and retain their market value despite global economic downturns. However, bitcoin has significant advantage over gold because of its digital form, decentralized nature, and portability. At the same time, despite the fact that Bitcoin has an algorithmically predetermined limited supply, it has a disinflationary economic model and its production will continue until ~2140.",
+      "We expect the demand for decentralized “store of value” assets to rise considerably as the risk of currency debasement increases. Institutional and individual investors become more aware of the flaws in the current financial system. This awareness will drive demand for non-correlated “store of value” assets. Our conviction is that the monetary value and the security of a store of value need not relate to any centralized power and blockchain technology elegantly solves this problem.",
+      "Currently, gold and bitcoin are considered the most efficient “store of value” assets. Both of them show low correlation with traditional asset classes and retain their market value despite economic downturns. However, Bitcoin offers several advantages over gold, including its digital nature, decentralization, and portability. Furthermore, despite its algorithmically predetermined and limited supply, Bitcoin has a disinflationary economic model.",
     ],
   },
   {
@@ -37,7 +37,7 @@ export const WhitePaperContentEn = [
   {
     heading: "VI. CONCLUSION",
     contents: [
-      "A new asset that has a limited supply and is secure has true value. The fact that it is censorship-resistant and portable makes it more advanced than gold or fiat money. Because of the flaws in the current financial system, with its overvalued assets, leveraged products, and centralized manipulation, the demand for decentralized and censorship-resistant “store of value” assets would increase significantly over time.",
+      "A new asset with limited supply and strong security has inherent value. Its censorship resistance and portability make it technologically advanced. Given the structural inefficiencies of the traditional financial system, including overvalued assets and leveraged products, demand for decentralized and censorship-resistant stores of value is likely to increase over time.",
       "DRC token has the potential to become a decentralized digital store of value with a zero inflation rate. The token is fully developed and operational and its holders are immediately able to use it for its intended functionality on the Ethereum network. The DRC token structure and limited supply are embedded into the code and cannot be changed by anyone.",
       "The DRC ecosystem is community-driven. No one has managerial control over DRC nor provides essential managerial efforts that affect its success as the DRC has fully decentralized structure.",
     ],

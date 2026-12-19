@@ -28,8 +28,8 @@ const Home: React.FC<HomeProps> = ({ lang = "en" }) => {
       <TopLogo />
 
       <h1 css={styles.tagline}>
-        When the traditional financial system is failing, and the next step is
-        unclear, a simple solution is required.
+        When the traditional financial system is unstable, and the next step is
+        unclear, a novel solution is required.
       </h1>
 
       <MarginBox

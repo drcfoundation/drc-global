@@ -9,7 +9,7 @@ export const STORY_OF_DRC: Record<Language, StoryOfDRC> = {
   en: {
     title: "The Story of DRC",
     contents: [
-      "Digital Reserve Currency was designed to become a decentralized digital store of value with a limited supply and a zero inflation rate. It was created during the COVID-19 crisis when fiscal and monetary policies have exposed serious vulnerabilities in the current financial system.",
+      "Digital Reserve Currency was designed to become a decentralized digital store of value with a limited supply and a zero inflation rate. It was created during the COVID-19 crisis when fiscal and monetary policies have exposed structural vulnerabilities in the financial system.",
       "DRC did not conduct a token sale and 100% of the total DRC supply has been issued directly to the market. The DRC token is fully developed and operational and has a unique utility of providing access to the Digital Reserve. No one controls or manages DRC as it has a fully decentralized structure.",
     ],
   },
