@@ -16,7 +16,7 @@ export const WhitePaperContentEn = [
     heading: "III. GROWING DEMAND FOR A DIGITAL STORE OF VALUE",
     contents: [
       "We expect the demand for decentralized “store of value” assets to rise considerably as the risk of currency debasement increases. Institutional and individual investors become more aware of the flaws in the current financial system. This awareness will drive demand for non-correlated “store of value” assets. Our conviction is that the monetary value and the security of a store of value need not relate to any centralized power and blockchain technology elegantly solves this problem.",
-      "Currently, gold and bitcoin are considered the most efficient “store of value” assets. Both of them show low correlation with traditional asset classes and retain their market value despite economic downturns. However, Bitcoin offers several advantages over gold, including its digital nature, decentralization, and portability. Furthermore, despite its algorithmically predetermined and limited supply, Bitcoin has a disinflationary economic model.",
+      "Currently, gold and bitcoin are considered the most efficient “store of value” assets. Both of them show low correlation with traditional asset classes and retain their market value despite economic downturns. However, Bitcoin offers several advantages over gold, including its digital nature, decentralization, and portability. Furthermore, while Bitcoin has an algorithmically predetermined and limited supply, it still has a disinflationary economic model.",
     ],
   },
   {
@@ -37,7 +37,7 @@ export const WhitePaperContentEn = [
   {
     heading: "VI. CONCLUSION",
     contents: [
-      "A new asset with limited supply and strong security has inherent value. Its censorship resistance and portability make it technologically advanced. Given the structural inefficiencies of the traditional financial system, including overvalued assets and leveraged products, demand for decentralized and censorship-resistant stores of value is likely to increase over time.",
+      "A new asset with limited supply and strong security has inherent value. Its censorship resistance and portability make it technologically advanced. Given the systemic inefficiencies of the traditional financial system, including overvalued assets and leveraged products, demand for decentralized and censorship-resistant stores of value is likely to increase over time.",
       "DRC token has the potential to become a decentralized digital store of value with a zero inflation rate. The token is fully developed and operational and its holders are immediately able to use it for its intended functionality on the Ethereum network. The DRC token structure and limited supply are embedded into the code and cannot be changed by anyone.",
       "The DRC ecosystem is community-driven. No one has managerial control over DRC nor provides essential managerial efforts that affect its success as the DRC has fully decentralized structure.",
     ],
