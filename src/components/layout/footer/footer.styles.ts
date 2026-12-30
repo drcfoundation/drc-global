@@ -8,12 +8,12 @@ const root = (theme: Theme): Interpolation => ({
   position: "relative",
   color: Colors.White,
   backgroundColor: theme.headerFooterBackground,
-  paddingTop: grid(3),
-  paddingBottom: grid(3),
+  paddingTop: grid(3.5),
+  paddingBottom: grid(3.5),
 
   [Device.Desktop]: {
-    paddingTop: grid(1.5),
-    paddingBottom: grid(1.5),
+    paddingTop: grid(2),
+    paddingBottom: grid(2),
   },
 });
 
