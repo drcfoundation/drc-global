@@ -100,7 +100,7 @@ export const communityLinks = {
     iconWhite: TelegramWhiteIcon,
   },
   twitter: {
-    displayLabel: "DRC<br>Twitter",
+    displayLabel: "Twitter",
     url: "https://twitter.com/DRCToken",
     iconBlack: TwitterBlackIcon,
     iconWhite: TwitterWhiteIcon,
@@ -130,13 +130,13 @@ export const communityLinks = {
     iconWhite: TrelloWhiteIcon,
   },
   drcFoundation: {
-    displayLabel: "DRC Foundation<br>Website",
+    displayLabel: "DRC Foundation",
     url: "https://drc.foundation",
     iconBlack: DrcFoundationBlackIcon,
     iconWhite: DrcFoundationWhiteIcon,
   },
   youtube: {
-    displayLabel: "DRC<br>YouTube",
+    displayLabel: "YouTube",
     url: "https://www.youtube.com/channel/UCXkqt2I6CYex3M74ojxgRmg",
     iconBlack: YoutubeBlackIcon,
     iconWhite: YoutubeWhiteIcon,
@@ -148,7 +148,7 @@ export const communityLinks = {
     iconWhite: RedditWhiteIcon,
   },
   communityArt: {
-    displayLabel: "DRC<br>Community Art",
+    displayLabel: "Artworks",
     url: "https://freeimage.host/drcfoundation",
     iconBlack: CommunityArtBlackIcon,
     iconWhite: CommunityArtWhiteIcon,
@@ -175,13 +175,13 @@ export const communityLinks = {
 
 export const marketLinks = {
   uniswapInfo: {
-    displayLabel: "DRC Info<br>Uniswap",
+    displayLabel: "Uniswap",
     url: "https://v2.info.uniswap.org/pair/0x53455f3b566d6968e9282d982dd1e038e78033ac",
     iconBlack: UniswapBlackIcon,
     iconWhite: UniswapWhiteIcon,
   },
   etherscan: {
-    displayLabel: "DRC Info<br>Etherscan",
+    displayLabel: "Etherscan",
     url: "https://etherscan.io/token/0xa150Db9b1Fa65b44799d4dD949D922c0a33Ee606",
     iconBlack: EtherscanBlackIcon,
     iconWhite: EtherscanWhiteIcon,
