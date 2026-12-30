@@ -28,7 +28,10 @@ const LinksSection: React.FC<LinksSectionProps> = ({ heading, links }) => {
         component="h2"
         size="small"
         textAlign="center"
-        margin={{ desktop: { bottom: grid(5) }, mobile: { bottom: grid(4) } }}
+        margin={{
+          desktop: { top: grid(2), bottom: grid(7) },
+          mobile: { top: grid(1.5), bottom: grid(6) },
+        }}
       >
         {heading}
       </Heading>
