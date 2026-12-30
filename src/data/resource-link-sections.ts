@@ -5,15 +5,15 @@ import {
   publicationLink,
 } from "./resource-links";
 
-export const communityResourceLinks = [
-  communityLinks.telegram,
+export const ecosystemResourceLinks = [
+  // communityLinks.telegram,
   // communityLinks.telegramAnnouncements,
   // communityLinks.telegramChinese,
   // communityLinks.telegramOutreach,
   // communityLinks.telegramAfrica,
   // communityLinks.telegramRussia,
   communityLinks.twitter,
-  communityLinks.discord,
+  // communityLinks.discord,
   // communityLinks.twitterVikings,
   // communityLinks.snapshot,
   communityLinks.drcFoundation,
@@ -24,6 +24,14 @@ export const communityResourceLinks = [
   // communityLinks.gitbook,
   informationLink.medium,
   informationLink.github,
+  marketLinks.uniswapInfo,
+  marketLinks.etherscan,
+  // marketLinks.coingecko,
+  // marketLinks.coinMarketCap,
+  // marketLinks.uniswapTrade,
+  // marketLinks.bittrex,
+  // marketLinks.bancor,
+  // marketLinks.dexTools,
 ];
 
 export const mediaPostLinks = [
@@ -35,15 +43,4 @@ export const mediaPostLinks = [
   publicationLink.hackernoon,
   publicationLink.benzinga,
   publicationLink.coinTelegraph,
-];
-
-export const marketResourceLinks = [
-  marketLinks.uniswapInfo,
-  marketLinks.etherscan,
-  marketLinks.coingecko,
-  marketLinks.coinMarketCap,
-  // marketLinks.uniswapTrade,
-  // marketLinks.bittrex,
-  // marketLinks.bancor,
-  // marketLinks.dexTools,
 ];

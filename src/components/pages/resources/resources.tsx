@@ -5,24 +5,17 @@ import Container from "../../ui-library/container/container";
 import { grid } from "../../ui-library/design-tokens/grid";
 import MarginBox from "../../ui-library/margin-box/margin-box";
 import LinksSection from "../../ui-library/links-section/links-section";
-import {
-  communityResourceLinks,
-  marketResourceLinks,
-} from "../../../data/resource-link-sections";
+import { ecosystemResourceLinks } from "../../../data/resource-link-sections";
 import LogoDivider from "./logo-divider/logo-divider";
 
 const headings = {
-  community: {
-    en: "Discussion and Community",
-    zh: "讨论 - 社区",
+  ecosystem: {
+    en: "Ecosystem Resources",
+    zh: "Ecosystem Resources",
   },
   media: {
     en: "Press and Media",
     zh: "媒体 - 新闻",
-  },
-  market: {
-    en: "Marketplace and Data",
-    zh: "市场 - 数据",
   },
   information: {
     en: "Information and Media",
@@ -47,21 +40,14 @@ const Resources: React.FC<ResourcesProps> = ({ lang = "en" }) => {
 
       <MarginBox margin={{ bottom: grid(3) }}>
         <LinksSection
-          heading={headings.community[lang]}
-          links={communityResourceLinks}
+          heading={headings.ecosystem[lang]}
+          links={ecosystemResourceLinks}
         />
       </MarginBox>
 
       {/* <MarginBox margin={{ bottom: grid(3) }}>
         <LinksSection heading={headings.media[lang]} links={mediaPostLinks} />
       </MarginBox> */}
-
-      <MarginBox margin={{ bottom: grid(3) }}>
-        <LinksSection
-          heading={headings.market[lang]}
-          links={marketResourceLinks}
-        />
-      </MarginBox>
     </Container>
   );
 };
